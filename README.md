@@ -1,116 +1,122 @@
 <div align="center">
 
-# Hi, I'm Abdulrhaman 👋
+# Eng_Abdulrhaman
 
-### Computer Vision Engineer · Python Developer · Software Builder
+### Computer Vision · Python · Intelligent Tools · Software Engineering
 
-**I turn visual problems into reliable software.**
+<p>
+  <strong>I build practical software that turns complex visual and analytical problems into clear, usable experiences.</strong>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-A--K69-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/A-K69)
-[![Python](https://img.shields.io/badge/Python-Expertise-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Computer Vision](https://img.shields.io/badge/Computer%20Vision-Builder-7C3AED?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
-[![Arabic / English](https://img.shields.io/badge/Arabic%20%2F%20English-RTL%20Ready-0EA5E9?style=for-the-badge)](https://github.com/A-K69)
+<p>
+  <a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/GitHub-Dev--KAIDO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://opencv.org/"><img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"></a>
+  <a href="https://github.com/Dev-KAIDO?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"></a>
+</p>
 
 </div>
 
 ---
 
-## About Me
+## About me
 
-I am a software developer with a strong interest in **computer vision, intelligent analysis tools, and polished user experiences**. My work combines practical engineering with visual thinking: I build systems that can understand images, reconstruct structured information, validate uncertain results, and present them clearly to people.
+I am **Abdulrhaman**, a software developer focused on computer vision, OCR, graph-based analysis, and polished developer tools. I care about building systems that are not only technically capable, but also understandable, testable, and useful in real workflows.
 
-I work with **Python, C++, C#, web technologies, computer vision, OCR, graph algorithms, desktop interfaces, and data visualization**. I am currently turning these interests into focused, useful projects rather than collecting technologies for their own sake.
+My approach is simple: **preserve evidence, validate the result, and make the next decision easier.**
 
 ```python
 class Abdulrhaman:
     focus = [
-        "Computer Vision",
-        "OCR and visual understanding",
-        "Graph algorithms and CPM / PERT",
+        "Computer vision and OCR",
+        "Graph algorithms and PERT / CPM",
         "Python engineering",
-        "Modern interfaces and dashboards",
+        "Interactive tools and dashboards",
+        "Arabic / English user experiences",
     ]
 
-    principle = "Correct results first. Beautiful experiences second. Never hide uncertainty."
+    principle = "Validate first. Explain clearly. Design with purpose."
 ```
 
-## Featured Project
+## Featured work
 
-<a href="https://github.com/A-K69/PERT-Critical-Path-Analyzer2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=A-K69&repo=PERT-Critical-Path-Analyzer2&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="PERT Critical Path Analyzer" />
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer">PERT Critical Path Analyzer</a></h3>
+      <p>Transforms PERT / CPM network diagrams into validated project networks for analysis and planning.</p>
+      <p><a href="https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer"><img src="https://img.shields.io/badge/View%20project-111827?style=flat-square&logo=github&logoColor=white" alt="View PERT project"></a> <img src="https://img.shields.io/badge/Computer%20Vision-7C3AED?style=flat-square" alt="Computer Vision"> <img src="https://img.shields.io/badge/PERT%20%2F%20CPM-0EA5E9?style=flat-square" alt="PERT / CPM"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Dev-KAIDO/ChemLabX_Lite">ChemLabX Lite</a></h3>
+      <p>An offline-first virtual chemistry lab PWA with Arabic / English support and a foundation designed for reliable learning.</p>
+      <p><a href="https://github.com/Dev-KAIDO/ChemLabX_Lite"><img src="https://img.shields.io/badge/View%20project-111827?style=flat-square&logo=github&logoColor=white" alt="View ChemLabX project"></a> <img src="https://img.shields.io/badge/PWA-14B8A6?style=flat-square" alt="PWA"> <img src="https://img.shields.io/badge/Offline--first-F59E0B?style=flat-square" alt="Offline first"></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Dev-KAIDO/CryptoEdu-Pro">CryptoEdu Pro</a></h3>
+      <p>An interactive bilingual desktop application for learning classical and modern cryptography step by step.</p>
+      <p><a href="https://github.com/Dev-KAIDO/CryptoEdu-Pro"><img src="https://img.shields.io/badge/View%20project-111827?style=flat-square&logo=github&logoColor=white" alt="View CryptoEdu project"></a> <img src="https://img.shields.io/badge/Interactive%20learning-2563EB?style=flat-square" alt="Interactive learning"></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Dev-KAIDO/agent-skills">Agent Skills</a></h3>
+      <p>A growing collection of reusable skills, workflows, and practical experiments for agentic software development.</p>
+      <p><a href="https://github.com/Dev-KAIDO/agent-skills"><img src="https://img.shields.io/badge/View%20project-111827?style=flat-square&logo=github&logoColor=white" alt="View agent skills"></a> <img src="https://img.shields.io/badge/Automation-9333EA?style=flat-square" alt="Automation"></p>
+    </td>
+  </tr>
+</table>
 
-### PERT & Critical Path Analyzer
+<details>
+<summary><strong>What I build</strong></summary>
 
-A desktop application that reads PERT/CPM network diagrams from images and transforms them into validated project networks.
+- **Computer vision:** image preprocessing, shape detection, diagram understanding, and visual evidence.
+- **OCR workflows:** extracting text from images while keeping uncertainty visible for human review.
+- **Graph analysis:** network validation, dependency modeling, PERT / CPM calculations, and critical-path analysis.
+- **Product interfaces:** desktop tools, responsive web experiences, dashboards, and bilingual UI foundations.
+- **Reliable delivery:** structured data export, testing, documentation, and maintainable project foundations.
 
-- Computer vision for shapes, arrows, and diagram structures.
-- OCR for activity IDs, labels, and durations.
-- Human review for uncertain detections instead of silent guesses.
-- Graph validation before CPM and PERT calculations.
-- Interactive review, evidence focus, confidence levels, and undo.
-- Export to JSON, CSV, Excel, and PDF.
-- Arabic / English UI foundation with RTL support.
+</details>
 
-> The project is designed around a simple rule: **an attractive result is not useful if the graph behind it is wrong.**
+<details>
+<summary><strong>Technology toolbox</strong></summary>
 
-[Explore the project →](https://github.com/A-K69/PERT-Critical-Path-Analyzer2)
-
-## Tech Toolbox
-
-<div align="center">
-
-[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
-[![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
-[![C#](https://skillicons.dev/icons?i=cs)](https://dotnet.microsoft.com/languages/csharp)
-[![OpenCV](https://skillicons.dev/icons?i=opencv)](https://opencv.org/)
-[![Qt](https://skillicons.dev/icons?i=qt)](https://www.qt.io/)
-[![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
-
-</div>
-
-| Area | What I build with it |
+| Area | Tools and concepts |
 | --- | --- |
-| **Languages** | Python · C++ · C# |
-| **Vision & OCR** | OpenCV · Tesseract · image preprocessing · shape detection |
-| **Engineering** | Graph models · validation pipelines · testing · CI |
-| **Interfaces** | Qt desktop UI · responsive web interfaces · interactive dashboards |
-| **Delivery** | Git · GitHub · JSON / CSV · Excel · PDF reports |
+| Languages | Python · C++ · C# · JavaScript |
+| Vision and OCR | OpenCV · Tesseract · image preprocessing · shape detection |
+| Analysis | Graph models · PERT / CPM · validation pipelines · data visualization |
+| Interfaces | Qt · HTML · CSS · responsive dashboards |
+| Delivery | Git · GitHub · JSON · CSV · Excel · PDF |
 
-## What I Care About
+</details>
 
-- **Reliable computer vision:** preserve evidence and show uncertainty instead of pretending every detection is correct.
-- **Useful interfaces:** make complex analysis understandable at the moment a decision is needed.
-- **Strong foundations:** separate detection, validation, analysis, and presentation so each layer can be tested.
-- **Continuous improvement:** measure real images, compare against ground truth, and fix the highest-impact bottleneck.
+## Engineering principles
 
-## GitHub Snapshot
+| Principle | What it means in practice |
+| --- | --- |
+| **Evidence over guesses** | Preserve the source evidence and show uncertainty instead of hiding it. |
+| **Validation before calculation** | Check the structure before producing a confident-looking result. |
+| **Useful complexity** | Keep powerful workflows understandable at the moment they matter. |
+| **Small, focused improvements** | Improve the highest-impact bottleneck instead of adding noise. |
+
+## GitHub activity
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=A-K69&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-K69&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top languages" />
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dev-KAIDO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" alt="GitHub statistics">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-KAIDO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top languages">
 </div>
 
-## Current Direction
-
-I am building a focused portfolio around **computer vision, intelligent desktop tools, graph-based analysis, and high-quality product design**. More projects are planned; they will be added when they are ready to show real value, not simply to make the profile look busy.
-
 <div align="center">
-
-### Build with purpose. Validate with evidence. Design with character.
-
+  <a href="https://github.com/Dev-KAIDO?tab=repositories">Explore all repositories →</a>
 </div>
 
 ---
 
 <div align="center">
 
-[![Profile views](https://komarev.com/ghpvc/?username=A-K69&color=7C3AED&style=flat-square)](https://github.com/A-K69)
+**Build with purpose · Validate with evidence · Design with character**
+
+<img src="https://komarev.com/ghpvc/?username=Dev-KAIDO&color=7C3AED&style=flat-square" alt="Profile views">
 
 </div>
