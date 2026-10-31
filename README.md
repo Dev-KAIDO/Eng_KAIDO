@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/portfolio-banner.svg" alt="Eng Abdulrhaman portfolio banner" width="100%">
+<img src="./assets/portfolio-showcase.svg" alt="Eng Abdulrhaman portfolio banner" width="100%">
 
 <br>
 
@@ -105,24 +105,7 @@ A growing collection of reusable skills, workflows, and experiments for agentic 
 
 <div align="center">
 
-### Languages
-
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="52" alt="Python"></a>
-<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="52" alt="C++"></a>
-<a href="https://dotnet.microsoft.com/languages/csharp"><img src="https://skillicons.dev/icons?i=cs" height="52" alt="C#"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="52" alt="JavaScript"></a>
-<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" height="52" alt="TypeScript"></a>
-<a href="https://www.w3.org/html/"><img src="https://skillicons.dev/icons?i=html" height="52" alt="HTML"></a>
-<a href="https://www.w3.org/Style/CSS/"><img src="https://skillicons.dev/icons?i=css" height="52" alt="CSS"></a>
-
-### Tools and platforms
-
-<a href="https://opencv.org/"><img src="https://skillicons.dev/icons?i=opencv" height="52" alt="OpenCV"></a>
-<a href="https://www.qt.io/"><img src="https://skillicons.dev/icons?i=qt" height="52" alt="Qt"></a>
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="52" alt="Git"></a>
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="52" alt="GitHub"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"><img src="https://skillicons.dev/icons?i=pwa" height="52" alt="PWA"></a>
-<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" height="52" alt="Linux"></a>
+<img src="./assets/portfolio-tech.svg" alt="Eng KAIDO technical areas" width="100%">
 
 </div>
 
@@ -132,16 +115,6 @@ A growing collection of reusable skills, workflows, and experiments for agentic 
 | **Analysis** | Graph models, dependency validation, PERT / CPM, data visualization |
 | **Interfaces** | Qt desktop UI, HTML, CSS, JavaScript, responsive dashboards |
 | **Delivery** | Git, GitHub, testing, documentation, JSON, CSV, Excel, PDF |
-
-## Development roadmap
-
-<table>
-<tr><th>Stage</th><th>Direction</th><th>Result I am aiming for</th></tr>
-<tr><td>01 · Foundation</td><td>Strengthen reusable vision, OCR, graph, and validation modules.</td><td>Smaller components that are easier to test and reuse.</td></tr>
-<tr><td>02 · Confidence</td><td>Measure detections against real examples and preserve uncertainty.</td><td>More transparent results and better human review.</td></tr>
-<tr><td>03 · Experience</td><td>Improve dashboards, bilingual UI, RTL, accessibility, and exports.</td><td>Tools that feel clear, not merely technically impressive.</td></tr>
-<tr><td>04 · Product</td><td>Turn the strongest experiments into dependable, documented products.</td><td>Software that solves a real workflow from input to decision.</td></tr>
-</table>
 
 <details>
 <summary><strong>Quick profile</strong></summary>
