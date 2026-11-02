@@ -35,11 +35,21 @@ This repository is my expanded engineering portfolio. It is not a list of techno
 
 <div align="center">
 
-<a href="#my-direction">01 · Direction</a> ·
-<a href="#what-i-bring-to-a-project">02 · Strengths</a> ·
-<a href="#featured-projects">03 · Projects</a> ·
-<a href="#technology-map">04 · Technology</a> ·
-<a href="#connect-with-the-main-profile">05 · Connect</a>
+<table>
+<tr>
+<td align="center"><a href="#my-direction"><img src="https://img.shields.io/badge/01-Explore-2563eb?style=for-the-badge" alt="01 Explore"><br><strong>Direction</strong></a></td>
+<td align="center">➜</td>
+<td align="center"><a href="#what-i-bring-to-a-project"><img src="https://img.shields.io/badge/02-Understand-0f766e?style=for-the-badge" alt="02 Understand"><br><strong>Strengths</strong></a></td>
+<td align="center">➜</td>
+<td align="center"><a href="#featured-projects"><img src="https://img.shields.io/badge/03-See-7c3aed?style=for-the-badge" alt="03 See"><br><strong>Projects</strong></a></td>
+<td align="center">➜</td>
+<td align="center"><a href="#technology-map"><img src="https://img.shields.io/badge/04-Understand-b45309?style=for-the-badge" alt="04 Understand"><br><strong>Technology</strong></a></td>
+<td align="center">➜</td>
+<td align="center"><a href="#connect-with-the-main-profile"><img src="https://img.shields.io/badge/05-Connect-475569?style=for-the-badge" alt="05 Connect"><br><strong>Profile</strong></a></td>
+</tr>
+</table>
+
+<sub><strong>Explore the direction → understand the strengths → inspect the projects → connect the dots.</strong></sub>
 
 </div>
 
