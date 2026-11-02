@@ -19,6 +19,39 @@ This repository is my expanded engineering portfolio. It is not a list of techno
 
 > **I do not want a system that only produces an answer. I want a system that can explain where the answer came from, how confident it is, and what a person should do next.**
 
+<div align="center">
+
+<a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/Short%20profile-Dev--KAIDO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Short profile"></a>
+<a href="#featured-projects"><img src="https://img.shields.io/badge/Project%20stories-Explore-b45309?style=for-the-badge&logo=github&logoColor=white" alt="Project stories"></a>
+<a href="#technology-map"><img src="https://img.shields.io/badge/Technical%20map-Read-0f766e?style=for-the-badge" alt="Technical map"></a>
+
+<br>
+
+<sub><strong>Dev-KAIDO is the first impression.</strong> Eng_KAIDO is the deeper engineering story.</sub>
+
+</div>
+
+## Portfolio navigation
+
+<div align="center">
+
+<a href="#my-direction">01 · Direction</a> ·
+<a href="#what-i-bring-to-a-project">02 · Strengths</a> ·
+<a href="#featured-projects">03 · Projects</a> ·
+<a href="#technology-map">04 · Technology</a> ·
+<a href="#connect-with-the-main-profile">05 · Connect</a>
+
+</div>
+
+### Portfolio at a glance
+
+| Focus | Evidence in this portfolio |
+| --- | --- |
+| **See** | Computer vision, OCR, diagram understanding, and visual evidence |
+| **Reason** | Graph models, dependencies, validation, PERT / CPM |
+| **Build** | Python tools, desktop applications, PWAs, and agent workflows |
+| **Explain** | Interfaces, exports, bilingual UX, and decisions people can trust |
+
 ## My direction
 
 My work is moving through four connected areas:
@@ -56,6 +89,17 @@ My work is moving through four connected areas:
 | **Progress over noise** | I improve the highest-impact bottleneck instead of collecting features. |
 
 </details>
+
+## Project index
+
+Use this index to choose where to go before reading the full project stories.
+
+| Project | Primary lens | What to inspect |
+| --- | --- | --- |
+| [PERT Critical Path Analyzer](https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer) | Vision + graphs | Detection, validation, confidence, and project networks |
+| [ChemLabX Lite](https://github.com/Dev-KAIDO/ChemLabX_Lite) | Product + PWA | Offline-first learning, bilingual UX, and interaction design |
+| [CryptoEdu Pro](https://github.com/Dev-KAIDO/CryptoEdu-Pro) | Education + desktop | Step-by-step algorithms and understandable transformations |
+| [Agent Skills](https://github.com/Dev-KAIDO/agent-skills) | Agents + workflows | Reusable skills, composition maps, and verification contracts |
 
 ## Featured projects
 
@@ -116,6 +160,15 @@ A growing collection of reusable skills, workflows, and experiments for agentic 
 | **Interfaces** | Qt desktop UI, HTML, CSS, JavaScript, responsive dashboards |
 | **Delivery** | Git, GitHub, testing, documentation, JSON, CSV, Excel, PDF |
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-Primary%20build%20language-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python primary build language">
+<img src="https://img.shields.io/badge/Computer%20Vision-Core%20specialty-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision core specialty">
+<img src="https://img.shields.io/badge/Graph%20Analysis-Reasoning%20layer-0f766e?style=for-the-badge" alt="Graph analysis reasoning layer">
+<img src="https://img.shields.io/badge/RTL%20%2B%20Bilingual-Product%20lens-b45309?style=for-the-badge" alt="Bilingual product lens">
+
+</div>
+
 <details>
 <summary><strong>Quick profile</strong></summary>
 <br>
@@ -131,6 +184,15 @@ profile = {
 ```
 
 </details>
+
+## What to explore next
+
+If you are visiting for the first time, this is the shortest route through the work:
+
+1. Start with [PERT Critical Path Analyzer](https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer) to see the vision and graph-analysis direction.
+2. Visit [ChemLabX Lite](https://github.com/Dev-KAIDO/ChemLabX_Lite) to see the product and bilingual-interface direction.
+3. Open [Agent Skills](https://github.com/Dev-KAIDO/agent-skills) to see how I organize reusable agent workflows.
+4. Return to the [main profile](https://github.com/Dev-KAIDO) for the concise overview.
 
 ## Connect with the main profile
 
