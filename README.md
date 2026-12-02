@@ -1,218 +1,239 @@
 <div align="center">
 
-<img src="./assets/portfolio-showcase.svg" alt="Eng Abdulrhaman portfolio banner" width="100%">
+<a href="#-featured-engineering-case-studies">
+  <img src="assets/portfolio-hero.jpg" alt="ENG_KAIDO — Abdulrhaman · Vision &amp; Graph Engineering" width="100%" />
+</a>
 
-<br>
+<br /><br />
 
-<a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/Main%20profile-Dev--KAIDO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Main profile"></a>
-<a href="https://github.com/Dev-KAIDO?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-Explore-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
-<a href="https://opencv.org/"><img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision"></a>
-<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+<img src="assets/identity-terminal.svg" alt="eng_kaido.profile.py — Evidence-First Engineering" width="900" />
+
+<br /><br />
+
+<!-- Language Switcher -->
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/Language-🇺🇸_English-eab308?style=for-the-badge&labelColor=09090b" alt="English Portfolio" /></a>
+  <a href="README.ar.md"><img src="https://img.shields.io/badge/اللغة-🇸🇦_العربية-3b82f6?style=for-the-badge&labelColor=09090b" alt="Arabic Portfolio" /></a>
+  <a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/Profile-Dev--KAIDO-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Main GitHub Profile" /></a>
+  <a href="https://dev-kaido.github.io/ChemLabX_Lite/"><img src="https://img.shields.io/badge/Live_Demo-ChemLabX_Lite-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ChemLabX Live Demo" /></a>
+</p>
+
+<!-- Verified Portfolio Metrics -->
+<p>
+  <img src="https://img.shields.io/badge/Focus-Computer_Vision_%2B_Graphs-3b82f6?style=flat-square&logo=opencv&logoColor=white" alt="Computer Vision + Graphs" />
+  <img src="https://img.shields.io/badge/Primary_Stack-Python_%C2%B7_PySide6_%C2%B7_JS-eab308?style=flat-square&logo=python&logoColor=white" alt="Python PySide6 JS" />
+  <img src="https://img.shields.io/badge/PERT_Analyzer-1%2C231_Unit_Tests-10b981?style=flat-square" alt="1231 Unit Tests" />
+  <img src="https://img.shields.io/badge/ChemLabX_Lite-143%2F143_Checks_Green-14b8a6?style=flat-square" alt="143/143 Checks" />
+  <img src="https://img.shields.io/badge/Agent_Skills-19_Callable_Workflows-a855f7?style=flat-square" alt="19 Callable Skills" />
+  <img src="https://img.shields.io/badge/UX_Lens-Arabic_%28RTL%29_%2B_English-f59e0b?style=flat-square" alt="Bilingual RTL/LTR" />
+</p>
+
+<!-- Executive Navigation -->
+<p>
+  <a href="#-engineering-direction"><b>🧭 Direction</b></a> •
+  <a href="#-engineering-principles--craft"><b>🏛️ Principles</b></a> •
+  <a href="#-featured-engineering-case-studies"><b>🚀 Case Studies</b></a> •
+  <a href="#-technology--capability-map"><b>🧰 Tech Radar</b></a> •
+  <a href="#-profile--next-steps"><b>🔗 Connect</b></a>
+</p>
 
 </div>
 
-# Welcome to my engineering space
+<p align="center">
+  <img src="assets/gold-divider.svg" alt="" width="100%" />
+</p>
 
-I am **Abdulrhaman**, a software developer building tools where **visual understanding, structured reasoning, and product design** meet.
+> [!IMPORTANT]
+> **"I do not want software that merely produces an answer. I build systems that preserve the evidence, surface uncertainty honestly, and make the next human decision unmistakable."**
+>
+> — **Abdulrhaman** (`@Dev-KAIDO`) · *Dev-KAIDO is the first impression. **Eng_KAIDO** is the complete engineering story.*
 
-This repository is my expanded engineering portfolio. It is not a list of technologies for decoration; it is a record of the questions I am exploring, the products I am shaping, and the standards I use to make software more dependable.
+Welcome to my expanded engineering portfolio. Rather than a generic list of buzzwords, this space documents how I turn raw visual inputs, mathematical graphs, and complex workflows into dependable, bilingual (**Arabic RTL / English LTR**) software products.
 
-> **I do not want a system that only produces an answer. I want a system that can explain where the answer came from, how confident it is, and what a person should do next.**
+---
+
+## 🧭 Engineering Direction
 
 <div align="center">
-
-<a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/Short%20profile-Dev--KAIDO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Short profile"></a>
-<a href="#featured-projects"><img src="https://img.shields.io/badge/Project%20stories-Explore-b45309?style=for-the-badge&logo=github&logoColor=white" alt="Project stories"></a>
-<a href="#technology-map"><img src="https://img.shields.io/badge/Technical%20map-Read-0f766e?style=for-the-badge" alt="Technical map"></a>
-
-<br>
-
-<sub><strong>Dev-KAIDO is the first impression.</strong> Eng_KAIDO is the deeper engineering story.</sub>
-
+  <img src="assets/pillars-showcase.jpg" alt="Four Engineering Pillars: SEE, REASON, BUILD, EXPLAIN" width="100%" />
 </div>
 
-## Portfolio navigation
+<br />
 
 <div align="center">
-
-<table>
-<tr>
-<td align="center"><a href="#my-direction"><img src="https://img.shields.io/badge/01-Explore-2563eb?style=for-the-badge" alt="01 Explore"><br><strong>Direction</strong></a></td>
-<td align="center">➜</td>
-<td align="center"><a href="#what-i-bring-to-a-project"><img src="https://img.shields.io/badge/02-Understand-0f766e?style=for-the-badge" alt="02 Understand"><br><strong>Strengths</strong></a></td>
-<td align="center">➜</td>
-<td align="center"><a href="#featured-projects"><img src="https://img.shields.io/badge/03-See-7c3aed?style=for-the-badge" alt="03 See"><br><strong>Projects</strong></a></td>
-<td align="center">➜</td>
-<td align="center"><a href="#technology-map"><img src="https://img.shields.io/badge/04-Understand-b45309?style=for-the-badge" alt="04 Understand"><br><strong>Technology</strong></a></td>
-<td align="center">➜</td>
-<td align="center"><a href="#connect-with-the-main-profile"><img src="https://img.shields.io/badge/05-Connect-475569?style=for-the-badge" alt="05 Connect"><br><strong>Profile</strong></a></td>
-</tr>
-</table>
-
-<sub><strong>Explore the direction → understand the strengths → inspect the projects → connect the dots.</strong></sub>
-
+  <img src="assets/engineering-pipeline.svg" alt="Engineering Pipeline: 01 Observe → 02 Understand → 03 Validate → 04 Communicate" width="900" />
 </div>
 
-### Portfolio at a glance
+<br />
 
-| Focus | Evidence in this portfolio |
-| --- | --- |
-| **See** | Computer vision, OCR, diagram understanding, and visual evidence |
-| **Reason** | Graph models, dependencies, validation, PERT / CPM |
-| **Build** | Python tools, desktop applications, PWAs, and agent workflows |
-| **Explain** | Interfaces, exports, bilingual UX, and decisions people can trust |
+| Pillar | Engineering Focus | How It Ships in My Work |
+| :---: | :--- | :--- |
+| 👁️ **See** | Computer Vision & OCR | OpenCV preprocessing, shape/arrow extraction, zone-cropped OCR (`eng` + `ara`), preserving raw visual evidence |
+| 🧠 **Reason** | Graphs & Mathematical Modeling | DAG topology validation, forward/backward CPM, 3-point PERT, cryptographic transforms (`mod 26` / `mod 28` / Feistel) |
+| 🛠️ **Build** | Resilient Product Architecture | Clean domain/UI separation, threaded PySide6 & CustomTkinter workers, offline-first PWAs, modular agent workflows |
+| ✨ **Explain** | Bilingual UX & Trustworthy Outputs | Arabic RTL / English LTR interfaces, step-by-step analysis panels, confidence badges, JSON/CSV/Excel/PDF exports |
 
-## My direction
+<p align="center">
+  <img src="assets/gold-divider.svg" alt="" width="100%" />
+</p>
 
-My work is moving through four connected areas:
+## 🏛️ Engineering Principles & Craft
 
 <table>
-<tr>
-<td width="25%" align="center"><h2>👁️</h2><strong>See</strong><br><sub>Computer vision, OCR, images and diagrams</sub></td>
-<td width="25%" align="center"><h2>🧠</h2><strong>Reason</strong><br><sub>Graphs, dependencies, PERT and CPM</sub></td>
-<td width="25%" align="center"><h2>🛠️</h2><strong>Build</strong><br><sub>Python tools, desktop apps and PWAs</sub></td>
-<td width="25%" align="center"><h2>✨</h2><strong>Explain</strong><br><sub>Interfaces, evidence and clear decisions</sub></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 Standards I Engineer By</h3>
+      <ul>
+        <li><b>Evidence Over Guesses:</b> Keep source crops and confidence signals inspectable instead of hiding low-certainty detections.</li>
+        <li><b>Validation Before Calculation:</b> Verify graph cycles, limits, and preconditions before trusting computed metrics.</li>
+        <li><b>Async Discipline:</b> Isolate heavy vision, OCR, and crypto tasks on worker threads with stale-result cancellation.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 Product &amp; UX Sensibility</h3>
+      <ul>
+        <li><b>Useful Complexity:</b> Break intimidating engineering pipelines into calm, guided steps with undoable reviews.</li>
+        <li><b>First-Class Bilingual Design:</b> Build native <b>Arabic (RTL)</b> and <b>English (LTR)</b> support from core models upward.</li>
+        <li><b>Design With Character:</b> Serious analytical tools deserve cohesive typography, clear hierarchy, and intentional visuals.</li>
+      </ul>
+    </td>
+  </tr>
 </table>
-
-<img src="./assets/engineering-pipeline.svg" alt="Engineering pipeline from evidence to dependable product" width="100%">
-
-## What I bring to a project
-
-- **Visual thinking:** I translate images, diagrams, and messy visual inputs into structured information.
-- **Analytical foundations:** I model relationships and dependencies before attempting calculations.
-- **Human review:** I keep uncertainty visible instead of silently turning guesses into facts.
-- **Product sense:** I care about the interface, the workflow, the export, and the moment where a user must make a decision.
-- **Bilingual perspective:** I design with Arabic / English usability and RTL foundations in mind.
-- **Engineering discipline:** I value separation of concerns, validation, tests, documentation, and maintainable code.
 
 <details>
-<summary><strong>My principles — open this section</strong></summary>
-<br>
+<summary><b>📋 Portfolio Matrix — Inspect All Public Flagship Projects at a Glance</b></summary>
 
-| Principle | How it appears in my work |
-| --- | --- |
-| **Evidence over guesses** | Source evidence stays visible and uncertain detections are reviewable. |
-| **Validation before calculation** | A graph or dataset is checked before it is used to produce a result. |
-| **Useful complexity** | Powerful workflows are broken into understandable steps. |
-| **Design with character** | Good engineering deserves a clear, memorable interface. |
-| **Progress over noise** | I improve the highest-impact bottleneck instead of collecting features. |
+<br />
+
+| Repository | Primary Domain | Core Stack | Verified Proof |
+| :--- | :--- | :--- | :--- |
+| [**PERT-Critical-Path-Analyzer**](https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer) | Vision + DAG Scheduling | Python, PySide6, OpenCV, Tesseract, NetworkX | `1,231` unit tests · Human Review Gate · AON & AOA |
+| [**ChemLabX_Lite**](https://github.com/Dev-KAIDO/ChemLabX_Lite) | Offline Interactive Education | Vanilla JS, HTML5, CSS3, Service Worker (PWA) | `143/143` automated checks · Live GitHub Pages demo |
+| [**CryptoEdu-Pro**](https://github.com/Dev-KAIDO/CryptoEdu-Pro) | Applied Cryptography Lab | Python, CustomTkinter, Ruff, PyInstaller | `9` ciphers (`28`-letter AR / `26` EN) · `53` test cases |
+| [**agent-skills**](https://github.com/Dev-KAIDO/agent-skills) | Agentic Workflow Engineering | JavaScript, Markdown Specs, Tooling Contracts | `19` callable skills · `1,025` reference docs · `0` lint warnings |
 
 </details>
 
-## Project index
+<p align="center">
+  <img src="assets/gold-divider.svg" alt="" width="100%" />
+</p>
 
-Use this index to choose where to go before reading the full project stories.
+## 🚀 Featured Engineering Case Studies
 
-| Project | Primary lens | What to inspect |
-| --- | --- | --- |
-| [PERT Critical Path Analyzer](https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer) | Vision + graphs | Detection, validation, confidence, and project networks |
-| [ChemLabX Lite](https://github.com/Dev-KAIDO/ChemLabX_Lite) | Product + PWA | Offline-first learning, bilingual UX, and interaction design |
-| [CryptoEdu Pro](https://github.com/Dev-KAIDO/CryptoEdu-Pro) | Education + desktop | Step-by-step algorithms and understandable transformations |
-| [Agent Skills](https://github.com/Dev-KAIDO/agent-skills) | Agents + workflows | Reusable skills, composition maps, and verification contracts |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📐 PERT &amp; Critical Path Analyzer</h3>
+      <p><b>Problem:</b> Turning hand-drawn or exported project network images into reliable CPM/PERT schedules without silent OCR errors corrupting critical paths.</p>
+      <ul>
+        <li><b>Architecture:</b> 4-layer clean Python design (<code>cv/</code> + <code>ocr/</code> + <code>graph/</code> + <code>analysis/</code> + <code>gui/</code>) supporting both <b>AON</b> and <b>AOA</b> diagrams.</li>
+        <li><b>Signature Feature:</b> An explicit <b>Human Review Gate</b> pauses uncertain nodes/arrows until verified (<code>TRUST: AUTHORITATIVE</code>), plus a manual Network Builder.</li>
+        <li><b>Verified:</b> <b>1,231 unit tests</b>, headless CLI, and JSON / CSV / Excel / PDF exports.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer"><img src="https://img.shields.io/badge/Explore_Repository-3b82f6?style=for-the-badge&logo=github&logoColor=white" alt="Explore PERT Analyzer" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 ChemLabX Lite</h3>
+      <p><b>Problem:</b> Students in bandwidth-constrained environments need safe, interactive chemistry experimentation without heavy servers or sign-up friction.</p>
+      <ul>
+        <li><b>Architecture:</b> Offline-first <b>Progressive Web App (PWA)</b> with Service Worker caching (<code>sw.js</code>) and zero external backend dependency.</li>
+        <li><b>Signature Feature:</b> Full <b>Arabic / English</b> interactive lab loop (Learn → Prepare → Explore → Observe → Quiz) storing progress locally per learner.</li>
+        <li><b>Verified:</b> <b>143/143 checks green</b> with live browser deployment on GitHub Pages.</li>
+      </ul>
+      <p>
+        <a href="https://dev-kaido.github.io/ChemLabX_Lite/"><img src="https://img.shields.io/badge/Live_Demo-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/Dev-KAIDO/ChemLabX_Lite"><img src="https://img.shields.io/badge/Code-18181b?style=for-the-badge&logo=github&logoColor=white" alt="ChemLabX Repo" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 CryptoEdu Pro</h3>
+      <p><b>Problem:</b> Cryptography learners often see ciphertext outputs without grasping the modular arithmetic, matrix keys, or Feistel rounds behind them.</p>
+      <ul>
+        <li><b>Architecture:</b> GUI-independent <code>CryptoOperationService</code> + declarative <code>core/registry.py</code> + async <code>CryptoController</code> worker with job cancellation.</li>
+        <li><b>Signature Feature:</b> <b>9 interactive algorithms</b> (Caesar, Affine, Vigenère, Playfair, Hill, Diffie-Hellman, RSA, S-DES, DES) with <b>native 28-letter Arabic</b> &amp; 26-letter English support and 4 dark themes.</li>
+        <li><b>Verified:</b> <b>53 tests across 7 suites</b> + PyInstaller desktop packaging.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Dev-KAIDO/CryptoEdu-Pro"><img src="https://img.shields.io/badge/Explore_Repository-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Explore CryptoEdu Pro" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Agent Skills Operating System</h3>
+      <p><b>Problem:</b> Unstructured AI prompts fail unpredictably on multi-step engineering tasks without clear boundaries, tool contracts, and verification checklists.</p>
+      <ul>
+        <li><b>Architecture:</b> Structured routing library separating trigger rules, methodology, deep domain references, and helper scripts.</li>
+        <li><b>Signature Feature:</b> <b>19 callable skills</b> backed by <b>1,025 curated reference files</b> and strict pre-delivery verification rules.</li>
+        <li><b>Verified:</b> Automated consistency validator passing with <b>0 errors · 0 warnings</b> across 1,189 tracked files.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/Dev-KAIDO/agent-skills"><img src="https://img.shields.io/badge/Explore_Repository-eab308?style=for-the-badge&logo=github&logoColor=09090b" alt="Explore Agent Skills" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-## Featured projects
+<p align="center">
+  <img src="assets/gold-divider.svg" alt="" width="100%" />
+</p>
 
-### 📐 [PERT Critical Path Analyzer](https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer)
-
-A computer-vision and graph-analysis application that turns PERT / CPM network diagrams into validated project networks.
-
-**What makes it meaningful:**
-
-- Detects shapes, arrows, activity identifiers, labels, and durations from images.
-- Uses OCR and image preprocessing while preserving the original visual evidence.
-- Gives uncertain detections a human-review path instead of making silent guesses.
-- Validates graph structure before running CPM and PERT calculations.
-- Supports confidence levels, evidence focus, interactive review, undo, and structured exports.
-- Designed with an Arabic / English interface foundation and RTL support in mind.
-
-<a href="https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer"><img src="https://img.shields.io/badge/Explore%20the%20project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore PERT Critical Path Analyzer"></a>
-
-### 🧪 [ChemLabX Lite](https://github.com/Dev-KAIDO/ChemLabX_Lite)
-
-An offline-first virtual chemistry laboratory focused on making interactive learning available even when connectivity is limited.
-
-**What I am exploring through it:**
-
-- A PWA foundation that works locally and feels responsive.
-- Bilingual learning experiences for Arabic and English users.
-- Clear interaction patterns for experiments, explanations, and feedback.
-- A reliable foundation that can grow without requiring a backend for every action.
-
-<a href="https://github.com/Dev-KAIDO/ChemLabX_Lite"><img src="https://img.shields.io/badge/Explore%20the%20project-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="Explore ChemLabX Lite"></a>
-
-### 🔐 [CryptoEdu Pro](https://github.com/Dev-KAIDO/CryptoEdu-Pro)
-
-An interactive bilingual desktop application for learning classical and modern cryptography step by step.
-
-**The goal:** turn abstract algorithms into visible, understandable transformations so learners can follow the process rather than only seeing the final output.
-
-<a href="https://github.com/Dev-KAIDO/CryptoEdu-Pro"><img src="https://img.shields.io/badge/Explore%20the%20project-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore CryptoEdu Pro"></a>
-
-### 🤖 [Agent Skills](https://github.com/Dev-KAIDO/agent-skills)
-
-A growing collection of reusable skills, workflows, and experiments for agentic software development. This represents my interest in making complex work repeatable, documented, and easier to improve.
-
-<a href="https://github.com/Dev-KAIDO/agent-skills"><img src="https://img.shields.io/badge/Explore%20the%20project-9333EA?style=for-the-badge&logo=github&logoColor=white" alt="Explore Agent Skills"></a>
-
-## Technology map
-
-<div align="center">
-
-<img src="./assets/portfolio-tech.svg" alt="Eng KAIDO technical areas" width="100%">
-
-</div>
-
-| Area | What I use it for |
-| --- | --- |
-| **Vision and OCR** | OpenCV, Tesseract, preprocessing, shape detection, visual evidence |
-| **Analysis** | Graph models, dependency validation, PERT / CPM, data visualization |
-| **Interfaces** | Qt desktop UI, HTML, CSS, JavaScript, responsive dashboards |
-| **Delivery** | Git, GitHub, testing, documentation, JSON, CSV, Excel, PDF |
+## 🧰 Technology & Capability Map
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/Python-Primary%20build%20language-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python primary build language">
-<img src="https://img.shields.io/badge/Computer%20Vision-Core%20specialty-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision core specialty">
-<img src="https://img.shields.io/badge/Graph%20Analysis-Reasoning%20layer-0f766e?style=for-the-badge" alt="Graph analysis reasoning layer">
-<img src="https://img.shields.io/badge/RTL%20%2B%20Bilingual-Product%20lens-b45309?style=for-the-badge" alt="Bilingual product lens">
-
+  <img src="assets/portfolio-tech.svg" alt="Technical Capabilities: Vision & OCR, Graph & Math, Product & UI, Agent Systems, QA & Delivery" width="900" />
 </div>
 
-<details>
-<summary><strong>Quick profile</strong></summary>
-<br>
+<br />
 
-```python
-profile = {
-    "name": "Abdulrhaman",
-    "focus": ["Computer Vision", "OCR", "Graph Analysis", "Python"],
-    "builds": ["Desktop tools", "PWAs", "Dashboards", "Agent workflows"],
-    "languages": ["Arabic", "English"],
-    "standard": "Validate first. Explain clearly. Design with purpose.",
-}
+```mermaid
+flowchart LR
+  CORE["Abdulrhaman (@Dev-KAIDO)"]
+  CORE --> V["👁️ Computer Vision & OCR"]
+  CORE --> G["🧠 Graphs, Math & Crypto"]
+  CORE --> P["🎨 Bilingual Product UI"]
+  CORE --> A["🤖 Agentic Workflows"]
+
+  V --> PERT["PERT Critical Path Analyzer"]
+  G --> PERT
+  G --> CRYPTO["CryptoEdu Pro"]
+  P --> PERT & CRYPTO & CHEM["ChemLabX Lite (PWA)"]
+  A --> SKILLS["Agent Skills (19 Skills)"]
 ```
 
-</details>
+| Domain | Core Technologies & Practices |
+| :--- | :--- |
+| **Computer Vision & OCR** | Python, OpenCV, Tesseract (`eng` + `ara`), adaptive thresholding, shape/arrow extraction, spatial association |
+| **Graphs, Scheduling & Algorithms** | NetworkX, DAG validation, CPM (`ES/EF/LS/LF`, Float), PERT (`O/M/P`), classical & block ciphers |
+| **Desktop, Web & Bilingual UX** | PySide6 (Qt6), CustomTkinter, HTML5/CSS3/JS, offline Service Workers (PWA), Arabic RTL / English LTR |
+| **Engineering Quality & Delivery** | `pytest`, `unittest`, `ruff`, GitHub Actions CI (`xvfb-run`), PyInstaller packaging, JSON/CSV/Excel/PDF exports |
 
-## What to explore next
+<p align="center">
+  <img src="assets/gold-divider.svg" alt="" width="100%" />
+</p>
 
-If you are visiting for the first time, this is the shortest route through the work:
+## 🔗 Profile & Next Steps
 
-1. Start with [PERT Critical Path Analyzer](https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer) to see the vision and graph-analysis direction.
-2. Visit [ChemLabX Lite](https://github.com/Dev-KAIDO/ChemLabX_Lite) to see the product and bilingual-interface direction.
-3. Open [Agent Skills](https://github.com/Dev-KAIDO/agent-skills) to see how I organize reusable agent workflows.
-4. Return to the [main profile](https://github.com/Dev-KAIDO) for the concise overview.
+If you are reviewing my work for the first time, here is the fastest path through the portfolio:
 
-## Connect with the main profile
+1. **Inspect Deep Engineering:** Open [**PERT Critical Path Analyzer**](https://github.com/Dev-KAIDO/PERT-Critical-Path-Analyzer) for CV/OCR evidence pipelines, graph validation, and PySide6 architecture.
+2. **Experience Product UX Live:** Launch [**ChemLabX Lite**](https://dev-kaido.github.io/ChemLabX_Lite/) directly in your browser to test offline-first bilingual interaction design.
+3. **Review Algorithmic Clarity:** Explore [**CryptoEdu Pro**](https://github.com/Dev-KAIDO/CryptoEdu-Pro) to see clean separation of service logic, threading, and educational UI.
+4. **Explore Agentic Discipline:** Browse [**Agent Skills**](https://github.com/Dev-KAIDO/agent-skills) to see how complex engineering workflows are codified and verified.
 
 <div align="center">
 
-<a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/Visit%20my%20main%20profile-Dev--KAIDO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit main profile"></a>
-<a href="https://github.com/Dev-KAIDO?tab=repositories"><img src="https://img.shields.io/badge/Browse%20all%20projects-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Browse projects"></a>
+<br />
 
-<br><br>
+<a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/Main_Profile-Dev--KAIDO-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Main Profile Dev-KAIDO" /></a>
+<a href="https://github.com/Dev-KAIDO?tab=repositories"><img src="https://img.shields.io/badge/Browse_All_Repositories-eab308?style=for-the-badge&logo=github&logoColor=09090b" alt="Browse All Repositories" /></a>
 
-<strong>Build with purpose · Validate with evidence · Design with character</strong>
+<br /><br />
+
+**Build with purpose · Preserve the evidence · Validate before trusting**
+
+<sub>© 2026 Abdulrhaman (`Dev-KAIDO`) · Crafted with precision</sub>
 
 </div>

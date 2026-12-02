@@ -1,1 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" role="img" aria-labelledby="title"><title id="title">Eng KAIDO technical areas</title><rect width="1200" height="170" rx="18" fill="#fffdf8" stroke="#e7e5e4"/><g font-family="Arial" text-anchor="middle"><g><circle cx="130" cy="75" r="39" fill="#dbeafe"/><text x="130" y="82" fill="#1d4ed8" font-size="15" font-weight="700">VISION</text><text x="130" y="138" fill="#57534e" font-size="13">OpenCV · OCR</text></g><g><circle cx="355" cy="75" r="39" fill="#dcfce7"/><text x="355" y="82" fill="#166534" font-size="15" font-weight="700">GRAPHS</text><text x="355" y="138" fill="#57534e" font-size="13">PERT · CPM</text></g><g><circle cx="580" cy="75" r="39" fill="#fef3c7"/><text x="580" y="82" fill="#92400e" font-size="15" font-weight="700">PRODUCT</text><text x="580" y="138" fill="#57534e" font-size="13">UI · UX · RTL</text></g><g><circle cx="805" cy="75" r="39" fill="#fce7f3"/><text x="805" y="82" fill="#9d174d" font-size="15" font-weight="700">DATA</text><text x="805" y="138" fill="#57534e" font-size="13">JSON · CSV · PDF</text></g><g><circle cx="1030" cy="75" r="39" fill="#ede9fe"/><text x="1030" y="82" fill="#6d28d9" font-size="15" font-weight="700">BUILD</text><text x="1030" y="138" fill="#57534e" font-size="13">Python · Qt · Web</text></g><path d="M178 75h130M403 75h130M628 75h130M853 75h130" stroke="#d6d3d1" stroke-width="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 198" width="920" height="198" role="img" aria-label="Eng_KAIDO Technical Capabilities: Vision, Graphs, Interfaces, Agents, Delivery">
+  <defs>
+    <linearGradient id="techBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#141418" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="918" height="196" rx="16" fill="url(#techBg)" stroke="#27272a" stroke-width="1.5" />
+
+  <!-- 1. Vision -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="164" height="158" rx="12" fill="#111217" stroke="#27272a" stroke-width="1.2" />
+    <rect x="0" y="0" width="164" height="5" rx="2.5" fill="#3b82f6" />
+    <text x="16" y="34" fill="#93c5fd" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">VISION &amp; OCR</text>
+    <text x="16" y="64" fill="#f4f4f5" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">OpenCV</text>
+    <text x="16" y="86" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Tesseract (EN/AR)</text>
+    <text x="16" y="108" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Shape &amp; Arrow CV</text>
+    <rect x="16" y="132" width="132" height="5" rx="2.5" fill="#1e293b" />
+    <rect x="16" y="132" width="118" height="5" rx="2.5" fill="#3b82f6" />
+  </g>
+
+  <!-- 2. Graphs -->
+  <g transform="translate(199, 20)">
+    <rect x="0" y="0" width="164" height="158" rx="12" fill="#111217" stroke="#27272a" stroke-width="1.2" />
+    <rect x="0" y="0" width="164" height="5" rx="2.5" fill="#eab308" />
+    <text x="16" y="34" fill="#fde047" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">GRAPH &amp; MATH</text>
+    <text x="16" y="64" fill="#f4f4f5" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">NetworkX / DAGs</text>
+    <text x="16" y="86" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">CPM &amp; PERT Engines</text>
+    <text x="16" y="108" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Crypto Algorithms</text>
+    <rect x="16" y="132" width="132" height="5" rx="2.5" fill="#272013" />
+    <rect x="16" y="132" width="116" height="5" rx="2.5" fill="#eab308" />
+  </g>
+
+  <!-- 3. Product UI -->
+  <g transform="translate(378, 20)">
+    <rect x="0" y="0" width="164" height="158" rx="12" fill="#111217" stroke="#27272a" stroke-width="1.2" />
+    <rect x="0" y="0" width="164" height="5" rx="2.5" fill="#10b981" />
+    <text x="16" y="34" fill="#6ee7b7" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">PRODUCT &amp; UI</text>
+    <text x="16" y="64" fill="#f4f4f5" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">PySide6 / CustomTk</text>
+    <text x="16" y="86" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Offline PWA / Web</text>
+    <text x="16" y="108" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">AR/EN + RTL UX</text>
+    <rect x="16" y="132" width="132" height="5" rx="2.5" fill="#0d2620" />
+    <rect x="16" y="132" width="120" height="5" rx="2.5" fill="#10b981" />
+  </g>
+
+  <!-- 4. Agent Systems -->
+  <g transform="translate(557, 20)">
+    <rect x="0" y="0" width="164" height="158" rx="12" fill="#111217" stroke="#27272a" stroke-width="1.2" />
+    <rect x="0" y="0" width="164" height="5" rx="2.5" fill="#a855f7" />
+    <text x="16" y="34" fill="#d8b4fe" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">AGENT SYSTEMS</text>
+    <text x="16" y="64" fill="#f4f4f5" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">19 Callable Skills</text>
+    <text x="16" y="86" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Verification Gates</text>
+    <text x="16" y="108" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Structured Specs</text>
+    <rect x="16" y="132" width="132" height="5" rx="2.5" fill="#231733" />
+    <rect x="16" y="132" width="112" height="5" rx="2.5" fill="#a855f7" />
+  </g>
+
+  <!-- 5. QA & Delivery -->
+  <g transform="translate(736, 20)">
+    <rect x="0" y="0" width="164" height="158" rx="12" fill="#111217" stroke="#27272a" stroke-width="1.2" />
+    <rect x="0" y="0" width="164" height="5" rx="2.5" fill="#f4f4f5" />
+    <text x="16" y="34" fill="#e4e4e7" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">QA &amp; DELIVERY</text>
+    <text x="16" y="64" fill="#f4f4f5" font-family="'Segoe UI', Inter, sans-serif" font-size="12.5">Pytest &amp; CI Flows</text>
+    <text x="16" y="86" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">JSON · CSV · PDF</text>
+    <text x="16" y="108" fill="#a1a1aa" font-family="'Segoe UI', Inter, sans-serif" font-size="12">Excel &amp; Packaging</text>
+    <rect x="16" y="132" width="132" height="5" rx="2.5" fill="#27272a" />
+    <rect x="16" y="132" width="122" height="5" rx="2.5" fill="#e4e4e7" />
+  </g>
+</svg>

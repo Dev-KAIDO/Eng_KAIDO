@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 172" width="920" height="172" role="img" aria-label="ملف التعريف الهندسي — Eng_KAIDO">
+  <defs>
+    <linearGradient id="ekBgAr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#141418" />
+    </linearGradient>
+    <linearGradient id="ekBorderAr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#71717a" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="918" height="170" rx="14" fill="url(#ekBgAr)" stroke="url(#ekBorderAr)" stroke-width="1.4" />
+  <path d="M2 38 H918" stroke="#27272a" stroke-width="1" />
+
+  <circle cx="24" cy="20" r="5" fill="#ef4444" />
+  <circle cx="42" cy="20" r="5" fill="#eab308" />
+  <circle cx="60" cy="20" r="5" fill="#10b981" />
+  <text x="86" y="24" fill="#a1a1aa" font-family="'Consolas', 'JetBrains Mono', monospace" font-size="12.5" font-weight="600">eng_kaido.profile.py</text>
+
+  <rect x="666" y="8" width="234" height="23" rx="11.5" fill="#18181b" stroke="#eab308" stroke-opacity="0.55" stroke-width="1" />
+  <circle cx="884" cy="19.5" r="3.6" fill="#eab308">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="870" y="23.5" text-anchor="end" fill="#fde047" font-family="'Cairo', 'Segoe UI', Tahoma, sans-serif" font-size="11" font-weight="700">هندسة برمجيات قائمة على الدليل</text>
+
+  <g fill="#52525b" font-family="'Consolas', monospace" font-size="12.5" text-anchor="end">
+    <text x="38" y="65">01</text>
+    <text x="38" y="88">02</text>
+    <text x="38" y="111">03</text>
+    <text x="38" y="134">04</text>
+    <text x="38" y="157">05</text>
+  </g>
+
+  <g font-family="'Consolas', 'JetBrains Mono', monospace" font-size="13">
+    <text x="56" y="65"><tspan fill="#c084fc">engineer</tspan><tspan fill="#71717a"> = </tspan><tspan fill="#fde047">"Abdulrhaman"</tspan><tspan fill="#71717a">  # @Dev-KAIDO</tspan></text>
+    <text x="56" y="88"><tspan fill="#c084fc">specialty</tspan><tspan fill="#71717a"> = [</tspan><tspan fill="#60a5fa">"Computer Vision"</tspan><tspan fill="#71717a">, </tspan><tspan fill="#34d399">"Graph Reasoning"</tspan><tspan fill="#71717a">, </tspan><tspan fill="#60a5fa">"Product UI"</tspan><tspan fill="#71717a">]</tspan></text>
+    <text x="56" y="111"><tspan fill="#c084fc">languages</tspan><tspan fill="#71717a"> = (</tspan><tspan fill="#fbbf24">"Arabic (RTL)"</tspan><tspan fill="#71717a">, </tspan><tspan fill="#fbbf24">"English (LTR)"</tspan><tspan fill="#71717a">)</tspan></text>
+    <text x="56" y="134"><tspan fill="#c084fc">delivery</tspan><tspan fill="#71717a">  = </tspan><tspan fill="#34d399">"Desktop (PySide6) · Offline PWA · Agent Workflows"</tspan></text>
+    <text x="56" y="157"><tspan fill="#c084fc">credo</tspan><tspan fill="#71717a">     = </tspan><tspan fill="#f4f4f5">"Validate first. Preserve evidence. Design with character."</tspan></text>
+  </g>
+
+  <rect x="615" y="144" width="7.5" height="15" rx="1.5" fill="#eab308">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </rect>
+</svg>
