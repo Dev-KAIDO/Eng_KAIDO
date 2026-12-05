@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>ENG_KAIDO · 3D Engineering Portfolio</title>
+  <meta name="description" content="Interactive 3D engineering portfolio of Abdulrhaman (@Dev-KAIDO) — Computer Vision, Graph Reasoning, Python, and Bilingual Software Products.">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="./styles/portfolio-3d.css">
+</head>
+<body>
+  <canvas id="gl" tabindex="0" aria-label="Interactive 3D Engineering Architecture. Drag to orbit, scroll to zoom, or select a module."></canvas>
+
+  <div class="labels" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand-pill">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">ENG_KAIDO</span>
+      <span class="brand-sub" id="brandSub">Abdulrhaman · Vision &amp; Graph Lab</span>
+    </div>
+    <div class="top-actions">
+      <button type="button" class="btn" id="langBtn">🇸🇦 العربية</button>
+      <button type="button" class="btn btn-gold" id="openDossier">Portfolio Dossier</button>
+    </div>
+  </header>
+
+  <section class="hero-intro" aria-live="polite">
+    <div class="hero-kicker" id="heroKicker">INTERACTIVE 3D ARCHITECTURE</div>
+    <h1 class="hero-title" id="heroTitle">Evidence-First Software.</h1>
+    <p class="hero-desc" id="heroDesc">Drag to orbit the 4-layer engineering core, slide Explode to inspect internal modules, or click any component.</p>
+  </section>
+
+  <aside class="part-card hidden" id="partCard" aria-live="polite">
+    <div class="part-card-head">
+      <span class="part-badge" id="partBadge">01 · SEE</span>
+      <button type="button" class="part-close" id="partClose" aria-label="Close">×</button>
+    </div>
+    <h3 id="partTitle">Vision &amp; OCR Lens</h3>
+    <p id="partDesc"></p>
+    <a class="btn btn-gold" id="partLink" href="#" target="_blank" rel="noopener noreferrer">Inspect</a>
+  </aside>
+
+  <nav class="dock" aria-label="3D Controls">
+    <div class="dock-group">
+      <label for="explode" id="explodeLabel">Explode</label>
+      <input id="explode" type="range" min="0" max="1" step="0.005" value="0">
+    </div>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <button type="button" class="btn" id="xray" aria-pressed="false">X-Ray</button>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <div class="dock-group">
+      <button type="button" class="btn" data-view="hero" aria-pressed="true">Hero</button>
+      <button type="button" class="btn" data-view="optics" aria-pressed="false">Vision</button>
+      <button type="button" class="btn" data-view="core" aria-pressed="false">Graph</button>
+      <button type="button" class="btn" data-view="top" aria-pressed="false">Top</button>
+    </div>
+  </nav>
+
+  <div class="drawer-backdrop" id="dossierBackdrop"></div>
+  <aside class="dossier" id="dossier" aria-hidden="true" aria-labelledby="dossierTitle">
+    <div class="dossier-header">
+      <h2 id="dossierTitle">Abdulrhaman (@Dev-KAIDO)</h2>
+      <button type="button" class="btn" id="closeDossier">Close</button>
+    </div>
+    <div class="dossier-body">
+      <div class="credo-box" id="credoBox"></div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div>
+        <h3 id="sectionProjects" style="margin:0 0 10px;font-size:15px;">Featured Engineering Projects</h3>
+        <div class="project-list" id="projectList"></div>
+      </div>
+
+      <div>
+        <h3 id="sectionTech" style="margin:0 0 10px;font-size:15px;">Technical Stack &amp; Specialties</h3>
+        <div class="tech-pills" id="techPills"></div>
+      </div>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;padding-top:6px;">
+        <a class="btn btn-gold" id="ghProfileBtn" href="https://github.com/Dev-KAIDO" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a class="btn" id="ghReposBtn" href="https://github.com/Dev-KAIDO?tab=repositories" target="_blank" rel="noopener noreferrer">All Repositories</a>
+      </div>
+    </div>
+  </aside>
+
+  <div id="loader">
+    <div class="loader-box">
+      <div class="loader-ring"></div>
+      <span>Loading 3D Architecture</span>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

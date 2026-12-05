@@ -10,18 +10,18 @@
 
 <br /><br />
 
-<!-- محوّل اللغة -->
+<!-- محوّل اللغة وتشغيل التجربة 3D -->
 <p>
-  <a href="README.ar.md"><img src="https://img.shields.io/badge/اللغة-🇸🇦_العربية-eab308?style=for-the-badge&labelColor=09090b" alt="النسخة العربية" /></a>
+  <a href="https://dev-kaido.github.io/Eng_KAIDO/?lang=ar"><img src="https://img.shields.io/badge/🌐_افتح_المعرض_ثلاثي_الأبعاد-Three.js_WebGL-eab308?style=for-the-badge&labelColor=09090b" alt="افتح المعرض ثلاثي الأبعاد" /></a>
+  <a href="README.ar.md"><img src="https://img.shields.io/badge/اللغة-🇸🇦_العربية-10b981?style=for-the-badge&labelColor=09090b" alt="النسخة العربية" /></a>
   <a href="README.md"><img src="https://img.shields.io/badge/Language-🇺🇸_English-3b82f6?style=for-the-badge&labelColor=09090b" alt="English Portfolio" /></a>
   <a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/الملف_الرئيسي-Dev--KAIDO-18181b?style=for-the-badge&logo=github&logoColor=white" alt="الملف الرئيسي" /></a>
-  <a href="https://dev-kaido.github.io/ChemLabX_Lite/"><img src="https://img.shields.io/badge/تجربة_حية-ChemLabX_Lite-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="تجربة ChemLabX" /></a>
 </p>
 
 <!-- مؤشرات موثقة -->
 <p>
   <img src="https://img.shields.io/badge/التخصص-الرؤية_الحاسوبية_%2B_الشبكات-3b82f6?style=flat-square&logo=opencv&logoColor=white" alt="Computer Vision + Graphs" />
-  <img src="https://img.shields.io/badge/التقنيات-Python_%C2%B7_PySide6_%C2%B7_JS-eab308?style=flat-square&logo=python&logoColor=white" alt="Python PySide6 JS" />
+  <img src="https://img.shields.io/badge/التجربة_3D-Three.js_r169_%C2%B7_Exploded_View-eab308?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js 3D Experience" />
   <img src="https://img.shields.io/badge/PERT_Analyzer-1%2C231_اختبار_وحدة-10b981?style=flat-square" alt="1231 Unit Tests" />
   <img src="https://img.shields.io/badge/ChemLabX_Lite-143%2F143_فحص_ناجح-14b8a6?style=flat-square" alt="143/143 Checks" />
   <img src="https://img.shields.io/badge/Agent_Skills-19_مهارة_قابلة_للاستدعاء-a855f7?style=flat-square" alt="19 Callable Skills" />
@@ -30,6 +30,7 @@
 
 <!-- تنقل سريع -->
 <p>
+  <a href="#-المعمارية-الهندسية-ثلاثية-الأبعاد"><b>🧊 العرض 3D</b></a> •
   <a href="#-التوجه-الهندسي"><b>🧭 التوجه</b></a> •
   <a href="#-المبادئ-والمعايير-الهندسية"><b>🏛️ المبادئ</b></a> •
   <a href="#-دراسات-حالة-لمشاريع-مختارة"><b>🚀 المشاريع</b></a> •
@@ -50,9 +51,45 @@
 >
 > — **عبدالرحمن (`@Dev-KAIDO`)** · *حساب `Dev-KAIDO` هو الانطباع الأول؛ أما **`Eng_KAIDO`** فهو القصة الهندسية الكاملة.*
 
-أهلاً بك في معرضي الهندسي الموسّع. هذا المستودع ليس مجرد سرد لمصطلحات تقنية، بل توثيق عملي لكيفية تحويلي المدخلات البصرية الخام والرسوم البيانية والأنظمة المعقدة إلى منتجات برمجية موثوقة ثنائية اللغة (**العربية RTL / الإنجليزية LTR**).
+أهلاً بك في معرضي الهندسي الموسّع. هذا المستودع ليس مجرد سرد لمصطلحات تقنية، بل توثيق عملي لكيفية تحويلي المدخلات البصرية الخام والرسوم البيانية والأنظمة المعقدة إلى منتجات برمجية موثوقة ثنائية اللغة (**العربية RTL / الإنجليزية LTR**)، مع **موقع ويب تفاعلي ثلاثي الأبعاد بتقنية Three.js**.
 
 ---
+
+## 🧊 المعمارية الهندسية ثلاثية الأبعاد
+
+</div>
+
+<div align="center">
+  <a href="https://dev-kaido.github.io/Eng_KAIDO/?lang=ar">
+    <img src="assets/portfolio-3d-turntable.gif" alt="معاينة حية للمشهد الهندسي ثلاثي الأبعاد مع التفكيك المعماري" width="94%" />
+  </a>
+  <br /><br />
+  <a href="https://dev-kaido.github.io/Eng_KAIDO/?lang=ar">
+    <img src="https://img.shields.io/badge/🚀_افتح_التجربة_الحية_ثلاثية_الأبعاد-dev--kaido.github.io%2FEng__KAIDO-eab308?style=for-the-badge&labelColor=09090b" alt="افتح التجربة الحية ثلاثية الأبعاد" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/3d-exploded-architecture.jpg" alt="تفكيك المعمارية 3D: الرؤية 01، الاستدلال 02، البناء 03، الشرح 04" width="100%" />
+</div>
+
+<br />
+
+<div dir="rtl">
+
+تم بناء المشهد التفاعلي برمجياً بالكامل باستخدام **Three.js (`r169`)** (`index.html`، `js/scene.js`، `js/explode.js`، `js/main.js`) مع إضاءة ACES Filmic وانعكاسات PMREM وتأثير Bloom ودعم `prefers-reduced-motion`:
+
+- **تفكيك معماري رباعي الطبقات:** اسحب شريط التفكيك (`0%` إلى `100%`) لفصل **01 · عدسة الرؤية و OCR**، **02 · نواة الشبكات الموجهة DAG**، **03 · القاعدة المعمارية**، و**04 · غلاف الوضوح الزجاجي**.
+- **وضع أشعة X واختيار الأجزاء:** فعّل X-Ray لجعل الغلاف الخارجي شفافاً ومتابعة نبض المسار الحرج، أو انقر على أي جزء لتحريك الكاميرا إليه وعرض بطاقته التفصيلية.
+- **واجهة حية ثنائية اللغة (`AR / EN`):** بدّل فوراً بين **العربية (RTL)** والإنجليزية داخل المشهد ثلاثي الأبعاد وملف المشاريع المنزلق.
+
+</div>
+
+<p align="center">
+  <img src="assets/gold-divider.svg" alt="" width="100%" />
+</p>
 
 ## 🧭 التوجه الهندسي
 

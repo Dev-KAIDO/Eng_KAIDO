@@ -10,18 +10,18 @@
 
 <br /><br />
 
-<!-- Language Switcher -->
+<!-- Language Switcher & Live 3D Launch -->
 <p>
-  <a href="README.md"><img src="https://img.shields.io/badge/Language-🇺🇸_English-eab308?style=for-the-badge&labelColor=09090b" alt="English Portfolio" /></a>
-  <a href="README.ar.md"><img src="https://img.shields.io/badge/اللغة-🇸🇦_العربية-3b82f6?style=for-the-badge&labelColor=09090b" alt="Arabic Portfolio" /></a>
+  <a href="https://dev-kaido.github.io/Eng_KAIDO/"><img src="https://img.shields.io/badge/🌐_Launch_3D_Interactive_Portfolio-Three.js_WebGL-eab308?style=for-the-badge&labelColor=09090b" alt="Launch 3D Interactive Portfolio" /></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Language-🇺🇸_English-3b82f6?style=for-the-badge&labelColor=09090b" alt="English Portfolio" /></a>
+  <a href="README.ar.md"><img src="https://img.shields.io/badge/اللغة-🇸🇦_العربية-10b981?style=for-the-badge&labelColor=09090b" alt="Arabic Portfolio" /></a>
   <a href="https://github.com/Dev-KAIDO"><img src="https://img.shields.io/badge/Profile-Dev--KAIDO-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Main GitHub Profile" /></a>
-  <a href="https://dev-kaido.github.io/ChemLabX_Lite/"><img src="https://img.shields.io/badge/Live_Demo-ChemLabX_Lite-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ChemLabX Live Demo" /></a>
 </p>
 
 <!-- Verified Portfolio Metrics -->
 <p>
   <img src="https://img.shields.io/badge/Focus-Computer_Vision_%2B_Graphs-3b82f6?style=flat-square&logo=opencv&logoColor=white" alt="Computer Vision + Graphs" />
-  <img src="https://img.shields.io/badge/Primary_Stack-Python_%C2%B7_PySide6_%C2%B7_JS-eab308?style=flat-square&logo=python&logoColor=white" alt="Python PySide6 JS" />
+  <img src="https://img.shields.io/badge/3D_Experience-Three.js_r169_%C2%B7_Exploded_View-eab308?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js 3D Experience" />
   <img src="https://img.shields.io/badge/PERT_Analyzer-1%2C231_Unit_Tests-10b981?style=flat-square" alt="1231 Unit Tests" />
   <img src="https://img.shields.io/badge/ChemLabX_Lite-143%2F143_Checks_Green-14b8a6?style=flat-square" alt="143/143 Checks" />
   <img src="https://img.shields.io/badge/Agent_Skills-19_Callable_Workflows-a855f7?style=flat-square" alt="19 Callable Skills" />
@@ -30,6 +30,7 @@
 
 <!-- Executive Navigation -->
 <p>
+  <a href="#-interactive-3d-engineering-architecture"><b>🧊 3D Showcase</b></a> •
   <a href="#-engineering-direction"><b>🧭 Direction</b></a> •
   <a href="#-engineering-principles--craft"><b>🏛️ Principles</b></a> •
   <a href="#-featured-engineering-case-studies"><b>🚀 Case Studies</b></a> •
@@ -48,9 +49,39 @@
 >
 > — **Abdulrhaman** (`@Dev-KAIDO`) · *Dev-KAIDO is the first impression. **Eng_KAIDO** is the complete engineering story.*
 
-Welcome to my expanded engineering portfolio. Rather than a generic list of buzzwords, this space documents how I turn raw visual inputs, mathematical graphs, and complex workflows into dependable, bilingual (**Arabic RTL / English LTR**) software products.
+Welcome to my expanded engineering portfolio. Rather than a generic list of buzzwords, this space documents how I turn raw visual inputs, mathematical graphs, and complex workflows into dependable, bilingual (**Arabic RTL / English LTR**) software products — including an **interactive Three.js 3D architectural web experience**.
 
 ---
+
+## 🧊 Interactive 3D Engineering Architecture
+
+<div align="center">
+  <a href="https://dev-kaido.github.io/Eng_KAIDO/">
+    <img src="assets/portfolio-3d-turntable.gif" alt="Eng_KAIDO Interactive 3D Turntable &amp; Explode Preview" width="94%" />
+  </a>
+  <br /><br />
+  <a href="https://dev-kaido.github.io/Eng_KAIDO/">
+    <img src="https://img.shields.io/badge/🚀_Open_Live_3D_Interactive_Site-dev--kaido.github.io%2FEng__KAIDO-eab308?style=for-the-badge&labelColor=09090b" alt="Open Live 3D Portfolio" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/3d-exploded-architecture.jpg" alt="3D Exploded Architecture: 01 SEE, 02 REASON, 03 BUILD, 04 EXPLAIN" width="100%" />
+</div>
+
+<br />
+
+Built procedurally in **Three.js (`r169`)** (`index.html`, `js/scene.js`, `js/explode.js`, `js/main.js`) with ACES Filmic tone mapping, studio PMREM reflections, instanced geometry, bloom post-processing, and `prefers-reduced-motion` support:
+
+- **Exploded 4-Layer Inspection:** Slide from `0%` to `100%` to separate **01 · Vision & OCR Lens**, **02 · Glowing 3D DAG Core**, **03 · Architecture Pedestal**, and **04 · Bilingual Clarity Prism**.
+- **X-Ray & Part Picking:** Toggle X-Ray on outer glass shells to inspect the live critical-path signal pulse, or click any 3D layer to fly the camera and open its architectural dossier card.
+- **Live Bilingual HUD (`AR / EN`):** Switch seamlessly between **English (LTR)** and **Arabic (RTL)** inside the 3D scene and slide-over Portfolio Dossier.
+
+<p align="center">
+  <img src="assets/gold-divider.svg" alt="" width="100%" />
+</p>
 
 ## 🧭 Engineering Direction
 
